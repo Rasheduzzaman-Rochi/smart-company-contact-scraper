@@ -3,7 +3,6 @@ import json
 import os
 import re
 import time
-from copy import copy
 from datetime import datetime
 from urllib.parse import urlparse
 
